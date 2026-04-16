@@ -1,54 +1,102 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hutan raya | Eksplorasi Alam Bebas</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jelajah Hutan | Harmoni Alam</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <header>
-        <div class="logo"> Hutan<span>Raya</span></div>
-        <nav>
-            <ul>
-                <li><a href="#">Beranda</a></li>
-                <li><a href="#">Galeri Alam</a></li>
-                <li><a href="#">Kontak</a></li>
-            </ul>
-        </nav>
+      <nav class="container-nav">
+        <div class="logo"><span></span> Pesona Hutan</div>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#">Beranda</a></li>
+          <li><a href="#ekosistem">Ekosistem</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+
+        <div class="menu-toggle" id="mobile-menu">
+          <span class="line1"></span>
+          <span class="line2"></span>
+          <span class="line3"></span>
+        </div>
+      </nav>
     </header>
 
     <section class="hero">
-        <h1>Kembali ke Pelukan Alam</h1>
-        <p>Lepaskan penat dan bergembira. Menghirup udara segar, mendengarkan kicauan burung, dan temukan kedamaian di tengah rimbunnya hutan tropis.</p>
-        <a href="#" class="btn">Mulai Penjelajahan</a>
+      <div class="hero-content">
+        <h1>Kembali ke Akar Alam</h1>
+        <p>
+          Rasakan kesejukan udara murni dan dengarkan bisikan pepohonan yang
+          telah berdiri selama berabad-abad.
+        </p>
+        <a href="#ekosistem" class="btn">Jelajahi Sekarang</a>
+      </div>
     </section>
 
-    <section class="services">
-        <h2>Pilihan Petualanganmu</h2>
-        <div class="grid-container">
-            <div class="card">
-                <div class="card-icon">🏕️</div>
-                <h3>Camping Ground</h3>
-                <p>Area berkemah yang aman dan nyaman di tengah hutan pinus. Lengkap dengan fasilitas api unggun dan tenda premium.</p>
-            </div>
-            <div class="card">
-                <div class="card-icon">🥾</div>
-                <h3>Jungle Trekking</h3>
-                <p>Susuri jalur pendakian rahasia menuju air terjun tersembunyi bersama pemandu lokal kami yang berpengalaman.</p>
-            </div>
-            <div class="card">
-                <div class="card-icon">🦉</div>
-                <h3>Wildlife Safari</h3>
-                <p>Pengalaman pengamatan flora dan fauna endemik secara langsung di habitat aslinya tanpa merusak ekosistem.</p>
-            </div>
+    <main id="ekosistem">
+      <h2 class="section-title">Ekosistem Hutan</h2>
+
+      <div class="grid-container">
+        <div class="card">
+          <img
+            src="photo-hutan 1.jpg"
+            alt="Hutan Hujan"
+          />
+          <div class="card-body">
+            <h3>Hutan Hujan</h3>
+            <p>
+              Pusat keanekaragaman hayati dengan curah hujan tinggi yang
+              mendukung jutaan spesies.
+            </p>
+          </div>
         </div>
-    </section>
+
+        <div class="card">
+          <img
+            src="photo-hutan 2.jpg"
+            alt="Hutan Lindung"
+          />
+          <div class="card-body">
+            <h3>Hutan Lindung</h3>
+            <p>
+              Area yang dijaga ketat untuk menjaga keseimbangan debit air dan
+              mencegah erosi tanah.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="photo-hutan 3.jpg"
+            alt="Flora Langka"
+          />
+          <div class="card-body">
+            <h3>Flora Unik</h3>
+            <p>
+              Temukan berbagai jenis tanaman endemik yang hanya bisa tumbuh di
+              kedalaman hutan liar.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
 
     <footer>
-        <p>&copy; 2026 Rimba Raya. Lestarikan Alam, Jaga Masa Depan.</p>
+      <p>&copy; 2026 Ekosistem Hutan. Menjaga Alam untuk Masa Depan.</p>
     </footer>
 
-</body>
+    <script>
+      const menuBtn = document.getElementById("mobile-menu");
+      const navItems = document.getElementById("nav-links");
+
+      menuBtn.addEventListener("click", () => {
+        navItems.classList.toggle("nav-active");
+        menuBtn.classList.toggle("toggle-anim");
+      });
+    </script>
+  </body>
 </html>
